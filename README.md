@@ -1,27 +1,28 @@
 ﻿# Rhodium World
 
 **Geschützte Kern-Architektur & Kryptografische Prüf-Quittungen**  
-*Konzipiert für Banken (1:1-Direktprinzip), Vertragsbeschleunigung & regulierte Unternehmensabläufe*
+*Einsetzbar für Banken (1:1-Prinzip), Vertrags- & Projektabläufe, Handwerk, Industrie sowie Luftfahrt*
 
 ---
 
-## Geschützter Kern & Wirtschaftlichkeit
+## Einsatzbereiche & Wirtschaftliches Potenzial
 
-**Rhodium World** arbeitet mit einem wie ein Bank-Tresor geschützten Kern. Partner und Kunden arbeiten ausschließlich über die freigegebene Schnittstelle mit den geprüften Ergebnissen und kryptografischen Quittungsbelegen (`SHA-256` & `ECDSA`), ohne Zugriff auf das geschützte Innenleben. Datenhaltung und Fehlerquellen werden dabei auf ein Minimum reduziert.
+**Rhodium World** arbeitet mit einem wie ein Bank-Tresor geschützten Kern. Partner und Kunden nutzen die freigegebene Schnittstelle mit geprüften Ergebnissen und kryptografischen Quittungsbelegen (`SHA-256` & `ECDSA`), ohne Zugriff auf das geschützte Innenleben. Datenhaltung und Fehlerquellen werden dabei auf ein Minimum reduziert.
 
-### Messbarer Nutzen im Einsatz
-- **Kein teurer Speicher-Overhead:** Aufträge werden ohne dauerhafte Speicherung fremder Kundendaten abgewickelt, was Infrastruktur- und Folgekosten auf ein Minimum senkt.
-- **Revisionssichere Quittung:** Jedes freigegebene Ergebnis wird mit einem nachprüfbaren `SHA-256`- und `ECDSA`-Beleg abgeschlossen.
-- **Branchenübergreifend einsetzbar:** Geeignet für Banken, Bau- und Handwerksverträge, Industrie und Infrastruktur – **ausdrücklich ausgeschlossen** sind Waffen-, Rüstungs- und Militäranwendungen.
+Durch die schnelle, regelbasierte Verarbeitung und den sofortigen Quittungsbeleg eröffnet **Rhodium World** erhebliches wirtschaftliches Potenzial dort, wo Vorgänge beschleunigt, abgesichert oder automatisiert werden:
+- **Banken & Zahlungsabwicklung (1:1-Prinzip):** Direkter 1:1-Betrieb mit sofortiger Stopp-Möglichkeit – freiwillig und ohne Zwang.
+- **Bau-, Handwerks- & Projektverträge:** Beschleunigte Prüfung, Kalkulation und Freigabe; wenn Vorgänge und Verträge schneller laufen, entsteht ein messbarer Zeit- und Geldvorteil.
+- **Handwerk & Gewerbe:** Unterstützende Prüf- und Ablaufbausteine für gewerbliche Prozesse (z. B. Dachdecker, Maler, Elektriker und allgemeine Betriebsprozesse).
+- **Industrie & Luftfahrt-Früherkennung:** Schnelle Erkennung von Anomalien und Abweichungen (z. B. bei Turbinen- und Betriebsdaten) mit lückenloser Quittierung.
+- **Ausdrücklicher Ausschluss:** Keine Nutzung für Waffen-, Rüstungs- oder Militärzwecke.
 
 ---
 
-## Maximale Freiheit & Klare Konditionen
+## Grundsätze & Konditionen
 
-- **Minütlich kündbar (Sofort-Ausstieg per Knopfdruck):** Keinerlei Vertragsbindung, keine Mindestlaufzeit und keine Kündigungsfristen. Wer die Nutzung per Knopfdruck beendet, ist in derselben Minute raus.
-- **1:1-Direktprinzip ohne Vorfinanzierung:** Reines Durchlauf-Modell ohne Auslagen, ohne Kredite und ohne langfristige Verpflichtungen. Stoppt eine Bank oder ein Partner, ist der Vorgang sofort gestoppt.
-- **Vergütung nur bei echtem Geldfluss (70 % / 30 %):** Eine Vergütung greift ausschließlich dann, wenn tatsächlich ein Geldfluss zustande kommt oder ein messbarer Zeitgewinn realisiert wird (**70 %** Lizenzgeber / **30 %** Partner). Bleibt der Geldfluss aus, entsteht keine Forderung.
-- **Eigenverantwortlicher Betrieb (Ohne Versicherung/Garantie):** Die Nutzung und Integration erfolgt vollständig auf eigene Verantwortung und eigenes Risiko des Partners bzw. Kunden. Es besteht ausdrücklich **keine Versicherungs-, Haftungs- oder Garantieleistung** durch den Lizenzgeber.
+- **Vergütung bei echtem Geldfluss & Zeitgewinn:** Ein Anteil greift dann, wenn tatsächlich ein Geldfluss zustande kommt oder ein messbarer Zeitvorteil erzielt wird. Bleibt der Geldfluss aus, entsteht keine Forderung.
+- **Minütlich kündbar:** Keine starre Zwangsbindung – jederzeit per Knopfdruck beendbar.
+- **Eigenverantwortlicher Betrieb:** Die Nutzung erfolgt auf eigene Verantwortung des jeweiligen Partners bzw. Kunden; es besteht ausdrücklich **keine Versicherungs-, Haftungs- oder Garantieleistung**.
 
 ---
 

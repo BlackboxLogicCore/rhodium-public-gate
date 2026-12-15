@@ -26,38 +26,38 @@
   <div class="header">
     <div>
       <h1 style="margin:0;font-size:26px;color:#fff;">Rhodium World</h1>
-      <div style="color:#94a3b8;font-size:14px;margin-top:6px;">Tresor-geschützter Kern &bull; 1:1-Direktprinzip &bull; Minütlich per Knopfdruck kündbar</div>
+      <div style="color:#94a3b8;font-size:14px;margin-top:6px;">Tresor-geschützter Kern &bull; Einsatzfelder &amp; Verdienstpotenzial bei echtem Geldfluss</div>
     </div>
-    <div class="badge">&#9679; SEALED CORE &bull; VERIFIED RECEIPTS</div>
+    <div class="badge">&#9679; VERIFIED RECEIPT</div>
   </div>
 
   <div class="grid">
-    <div class="card"><div class="label">Kündbarkeit</div><div class="val green">Minütlich per Knopfdruck</div></div>
-    <div class="card"><div class="label">Abrechnung</div><div class="val">Nur bei echtem Geldfluss</div></div>
-    <div class="card"><div class="label">Haftung &amp; Versicherung</div><div class="val gold">Eigenverantwortlich / Ohne</div></div>
-    <div class="card"><div class="label">Partner-Aufteilung</div><div class="val green">70 % / 30 % &bull; 1:1</div></div>
+    <div class="card"><div class="label">Verdienst &amp; Nutzen</div><div class="val green">Geldfluss &amp; Zeitgewinn</div></div>
+    <div class="card"><div class="label">Banken-Ablauf</div><div class="val">1:1 &bull; Sofort-Stopp</div></div>
+    <div class="card"><div class="label">Laufzeit</div><div class="val green">Minütlich kündbar</div></div>
+    <div class="card"><div class="label">Kern &amp; Haftung</div><div class="val gold">Tresor &bull; Ohne Versicherung</div></div>
   </div>
 
   <div class="box">
-    <div class="label">Einsatzbereiche &amp; Freigegebene Schnittstelle</div>
-    <div style="font-size:19px;font-weight:700;margin:8px 0;color:#fff;" id="branch">Initialisiere Schnittstelle...</div>
+    <div class="label">Einsatzbereiche &amp; Potenzial</div>
+    <div style="font-size:19px;font-weight:700;margin:8px 0;color:#fff;" id="branch">Starte Übersicht...</div>
     <div id="mods" style="margin-bottom:12px;"></div>
-    <div class="label">Verifizierter SHA-256 Quittungsbeleg</div>
+    <div class="label">Kryptografischer Quittungsbeleg (SHA-256)</div>
     <div class="sha">60686d6c164f98a1b63d96fcbbec258166a9eeaa234397770932c6f1f62ba829</div>
   </div>
 
   <div class="box">
-    <div class="label" style="margin-bottom:10px;">Status-Monitor (Tresor-Schnittstelle &amp; 1:1-Prüfung)</div>
+    <div class="label" style="margin-bottom:10px;">Live-Durchlauf-Ansicht (Einsatzbereiche &amp; Potenzial)</div>
     <div class="log" id="logs"></div>
   </div>
 </div>
 
 <script>
 const scenarios = [
-  { name: "Banken-Abwicklung (1:1-Direktprinzip — Sofort-Stopp per Knopfdruck)", mods: ["MOD_1_TO_1_FLOW", "MOD_INSTANT_STOP", "MOD_VAULT_RECEIPT"], note: "Minütlich kündbar | Ohne Versicherung/Haftung" },
-  { name: "Handwerk, Bau & Projektverträge (Kalkulation & Zeitgewinn)", mods: ["MOD_CONTRACT_CHECK", "MOD_TIME_GAIN", "MOD_CASHFLOW_TRIGGER"], note: "Anteil greift erst bei echtem Geldfluss" },
-  { name: "Industrie & Luftfahrt-Telemetrie (Anomalie-Früherkennung)", mods: ["MOD_ANOMALY_WATCH", "MOD_MIN_STORAGE", "MOD_SHA256_SEAL"], note: "Speicher & Fehler auf Minimum reduziert" },
-  { name: "Rollout- & Lizenzpartner (70 % Lizenzgeber / 30 % Partner)", mods: ["MOD_SEALED_CORE", "MOD_CASHFLOW_SPLIT_70_30", "MOD_NO_LOCKIN"], note: "Keine Rüstung | Eigenverantwortlicher Betrieb" }
+  { name: "Banken (1:1-Prinzip)", mods: ["1:1-Direktlauf", "Sofort-Stopp möglich", "Freiwillig"], note: "Hohes Volumenpotenzial ohne Zwang" },
+  { name: "Bau-, Handwerks- & Projektverträge", mods: ["Schnellere Abläufe", "Zeitgewinn", "Geldfluss-Bezug"], note: "Beschleunigte Verträge schaffen direkten wirtschaftlichen Nutzen" },
+  { name: "Handwerk & Gewerbe (Dachdecker, Maler, Elektriker u. a.)", mods: ["Prüf-Bausteine", "Klare Quittung", "Auf Minimum reduziert"], note: "Breites Einsatzfeld für gewerbliche Abläufe" },
+  { name: "Industrie & Luftfahrt (Früherkennung & Anomalien)", mods: ["Turbinen- & Anomalie-Check", "Schnelle Meldung", "Prüf-Quittung"], note: "Früherkennung schützt vor Ausfällen & hohen Folgekosten" }
 ];
 let idx = 0;
 const history = [];
@@ -69,8 +69,8 @@ function tick() {
   document.getElementById('mods').innerHTML = s.mods.map(m => `<span class="pill">${m}</span>`).join('');
 
   const ts = new Date().toLocaleTimeString('de-DE');
-  history.unshift(`[${ts}] VERIFIED | ${s.name} — ${s.note}`);
-  if (history.length > 7) history.pop();
+  history.unshift(`[${ts}] ${s.name} — ${s.note}`);
+  if (history.length > 6) history.pop();
   document.getElementById('logs').innerHTML = history.join('<br>');
 }
 setInterval(tick, 2200);
