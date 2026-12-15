@@ -1,0 +1,11 @@
+﻿{
+  "schema": "RHODIUM-CLOSED-CONTAINER-AB-V1",
+  "status": "RELEASED",
+  "package_id": "DEMO-PKG-20261215-184556",
+  "recipient_id": "ENTERPRISE-PARTNER-DEMO",
+  "verified_timestamp_utc": "2026-12-15T17:45:56Z",
+  "core_latency_ms": 0.093,
+  "sha256_receipt": "60686d6c164f98a1b63d96fcbbec258166a9eeaa234397770932c6f1f62ba829",
+  "vault_signing_status": "PASS (Hardware/OS ECDSA Pinned)",
+  "storage_mode": "Zero-Storage RAM-Only"
+}
